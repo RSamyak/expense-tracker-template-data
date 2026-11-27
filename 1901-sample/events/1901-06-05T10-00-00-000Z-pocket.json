@@ -1,0 +1,11 @@
+{
+  "entry": "pocket",
+  "at": "1901-06-05T10:00:00.000Z",
+  "by": "asha",
+  "kind": "cash",
+  "date": "1901-06-05",
+  "note": "Cash taken out for own use is own cash below zero.",
+  "member": "asha",
+  "currency": "EUR",
+  "amount": "-30"
+}

@@ -1,0 +1,14 @@
+{
+  "entry": "gifts",
+  "at": "1901-06-04T10:00:00.000Z",
+  "by": "asha",
+  "kind": "expense",
+  "date": "1901-06-04",
+  "description": "Gifts",
+  "category": "Shopping",
+  "currency": "EUR",
+  "paid": {
+    "asha": "60"
+  },
+  "via": "Cash"
+}
